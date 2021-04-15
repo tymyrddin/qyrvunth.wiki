@@ -1,3 +1,3 @@
 Welcome to the qyrvunth wiki!
 
-[Regular expressions cheatsheet]
+[Regex cheatsheet](regex-cheatsheet.md)
